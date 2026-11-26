@@ -1,34 +1,43 @@
 {
   "expo": {
-    "name": "MOVIEFLIX",
+    "name": "MovieFlix",
     "slug": "movie-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./src/assets/images/movie-icon.png",
+    "icon": "./src/assets/images/icon-movie.png",
     "scheme": "movieapp",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./src/assets/expo.icon"
     },
     "android": {
+      "package": "com.movieapp.movieflix",
       "adaptiveIcon": {
-        "backgroundColor": "#000000",
-        "foregroundImage": "./src/assets/images/movie-icon.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./src/assets/images/icon-movie.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
-      "favicon": "./src/assets/images/favicon.png"
+      "favicon": "./src/assets/images/icon-movie.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#000000",
-          "image": "./src/assets/images/movie-icon.png",
+          "backgroundColor": "#FFFFFF",
+          "image": "./src/assets/images/icon-movie.png",
           "imageWidth": 200
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
         }
       ],
       "expo-font",
@@ -39,6 +48,16 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f438a510-eb90-4ae1-8c12-7357135580bb"
+      }
     }
   }
 }
